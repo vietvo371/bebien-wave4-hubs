@@ -1,0 +1,131 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Hub 10 (Phố cổ Hội An ➔ Bé Biển): Lộ trình từ Phố cổ Hội An về Đà Nẵng ăn tối hải sản tươi sống tại 202 Võ Nguyên Giáp",
+    "inLanguage": "vi",
+    "author": {
+      "@type": "Organization",
+      "name": "Hải Sản Đà Nẵng Bé Biển"
+    },
+    "datePublished": "2026-12-26",
+    "mainEntityOfPage": "https://haisanbebien.com/tu-hoi-an-den-hai-san-be-bien"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Hải Sản Đà Nẵng Bé Biển",
+    "alternateName": [
+      "Bé Biển Seafood Da Nang",
+      "다낭 베비엔 해산물",
+      "岘港贝海海鲜餐厅",
+      "峴港貝海海鮮餐廳"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "202 Võ Nguyên Giáp, Phường An Hải",
+      "addressLocality": "Đà Nẵng",
+      "addressCountry": "VN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 16.0685271,
+      "longitude": 108.2449805
+    },
+    "openingHours": "Mo-Su 09:00-02:00",
+    "telephone": "+84905775142",
+    "url": "https://haisanbebien.com/",
+    "hasMenu": "https://haisanbebien.com/menu-haisanbebien.pdf",
+    "sameAs": [
+      "https://www.google.com/maps?cid=13916594470133077361",
+      "https://www.tripadvisor.com/Restaurant_Review-g298085-d16803052-Reviews-Hai_San_Be_Bien-Da_Nang.html",
+      "https://www.youtube.com/@HaiSanDaNangBeBien",
+      "https://blog.naver.com/haisanbebien",
+      "https://pf.kakao.com/_DWNeX"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Từ Phố cổ Hội An đến Hải Sản Đà Nẵng Bé Biển mất bao lâu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Khoảng 28.0 km (~38 phút, cước Grab tham khảo 320.000đ). Trục ven biển Lạc Long Quân ➔ Trường Sa ➔ Võ Nguyên Giáp."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hải Sản Đà Nẵng Bé Biển mở cửa đến mấy giờ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quán mở cửa liên tục 09:00 – 02:00 sáng hàng ngày, phục vụ cả bữa trưa, bữa tối gia đình và ăn khuya sau chuyến bay đêm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Không gian tại 202 Võ Nguyên Giáp như thế nào?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Không gian mở rộng rãi, trần cao, thoáng mát gió biển tự nhiên ngay mặt tiền biển Mỹ Khê, thuận tiện cho cả gia đình 3 thế hệ và đoàn 16–45 chỗ."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quy trình chọn và cân hải sản tại Bé Biển có minh bạch không?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Khách tự tay chọn hải sản bơi sống tại bể kính có niêm yết giá rõ ràng; nhân viên vớt ráo nước và đặt lên cân điện tử công khai trước mặt khách."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quán có bãi đỗ xe cho ô tô gia đình và xe du lịch 45 chỗ không?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Có. Quán có bãi đỗ xe miễn phí cho cả ô tô gia đình lẫn xe du lịch 16–45 chỗ ngay mặt tiền 202 Võ Nguyên Giáp, Phường An Hải."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ngoài hải sản tươi sống, trẻ nhỏ và người lớn tuổi có món gì dễ ăn?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quán phục vụ đầy đủ mâm cơm gia đình Việt Nam: cá kho tộ, canh chua hải sản, cơm chiên hải sản, cháo hải sản không cay và rau muống xào tỏi."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Trang chủ",
+        "item": "https://haisanbebien.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Hub 10 (Phố cổ Hội An ➔ Bé Biển): Lộ trình từ Phố cổ Hội An về Đà Nẵng ăn tối hải sản tươi sống tại 202 Võ Nguyên Giáp",
+        "item": "https://haisanbebien.com/tu-hoi-an-den-hai-san-be-bien"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Meal & Route Planner — Phố cổ Hội An",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "VND"
+    }
+  }
+]

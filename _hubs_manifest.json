@@ -1,0 +1,142 @@
+[
+  {
+    "tid": "W4-036",
+    "folder": "w4-036-tu-furama-resort-den-hai-san-be-bien",
+    "title": "Hub 01 (Furama Resort ➔ Bé Biển): Hướng dẫn di chuyển từ Furama Resort Đà Nẵng đến Hải Sản Bé Biển (202 Võ Nguyên Giáp)",
+    "target_url": "https://haisanbebien.com/tu-furama-resort-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-037",
+    "folder": "w4-037-tu-pullman-danang-den-hai-san-be-bien",
+    "title": "Hub 02 (Pullman Danang ➔ Bé Biển): Từ Pullman Danang Beach Resort ăn hải sản tươi sống tại Bé Biển",
+    "target_url": "https://haisanbebien.com/tu-pullman-danang-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-038",
+    "folder": "w4-038-tu-hyatt-regency-den-hai-san-be-bien",
+    "title": "Hub 03 (Hyatt Regency ➔ Bé Biển): Tuyến ăn tối từ Hyatt Regency Danang Resort & Spa dọc biển Mỹ Khê đến 202 Võ Nguyên Giáp",
+    "target_url": "https://haisanbebien.com/tu-hyatt-regency-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-039",
+    "folder": "w4-039-tu-sala-danang-den-hai-san-be-bien",
+    "title": "Hub 04 (Sala Danang Beach Hotel ➔ Bé Biển): Từ khách sạn Sala Đà Nẵng đi bộ dọc bờ biển Mỹ Khê tới Hải Sản Bé Biển",
+    "target_url": "https://haisanbebien.com/tu-sala-danang-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-040",
+    "folder": "w4-040-tu-mandila-beach-hotel-den-hai-san-be-bien",
+    "title": "Hub 05 (Mandila Beach Hotel ➔ Bé Biển): Trải nghiệm ăn hải sản cách khách sạn Mandila vài phút đi bộ tại 202 Võ Nguyên Giáp",
+    "target_url": "https://haisanbebien.com/tu-mandila-beach-hotel-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-041",
+    "folder": "w4-041-tu-intercontinental-danang-den-hai-san-be-bien",
+    "title": "Hub 06 (InterContinental Danang ➔ Bé Biển): Hành trình từ InterContinental Danang Sun Peninsula Resort về ăn hải sản bơi bể Mỹ Khê",
+    "target_url": "https://haisanbebien.com/tu-intercontinental-danang-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-042",
+    "folder": "w4-042-tu-novotel-danang-den-hai-san-be-bien",
+    "title": "Hub 07 (Novotel Danang Premier Han River ➔ Bé Biển): Từ Novotel Sông Hàn qua cầu Sông Hàn đến 202 Võ Nguyên Giáp ăn hải sản xuyên đêm 09:00 – 02:00",
+    "target_url": "https://haisanbebien.com/tu-novotel-danang-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-043",
+    "folder": "w4-043-tu-hilton-danang-den-hai-san-be-bien",
+    "title": "Hub 08 (Hilton Da Nang ➔ Bé Biển): Hướng dẫn từ Hilton Đà Nẵng (Bạch Đằng) sang biển Mỹ Khê thưởng thức hải sản tươi sống & mâm cơm gia đình",
+    "target_url": "https://haisanbebien.com/tu-hilton-danang-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-044",
+    "folder": "w4-044-tu-khu-an-thuong-den-hai-san-be-bien",
+    "title": "Hub 09 (Khu phố Tây An Thượng ➔ Bé Biển): Từ khu du lịch An Thượng đến 202 Võ Nguyên Giáp",
+    "target_url": "https://haisanbebien.com/tu-khu-an-thuong-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-045",
+    "folder": "w4-045-tu-hoi-an-den-hai-san-be-bien",
+    "title": "Hub 10 (Phố cổ Hội An ➔ Bé Biển): Lộ trình từ Phố cổ Hội An về Đà Nẵng ăn tối hải sản tươi sống tại 202 Võ Nguyên Giáp",
+    "target_url": "https://haisanbebien.com/tu-hoi-an-den-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-046",
+    "folder": "w4-046-le-hoi-phao-hoa-diff-2026-an-hai-san-be-bien",
+    "title": "Hub 11 (Lễ hội Pháo hoa DIFF 2026): Lịch trình xem Pháo hoa Quốc tế Đà Nẵng DIFF 2026 & đặt bàn ăn hải sản đêm mở đến 02:00 sáng",
+    "target_url": "https://haisanbebien.com/le-hoi-phao-hoa-diff-2026-an-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-047",
+    "folder": "w4-047-mua-hai-san-ngon-nhat-da-nang",
+    "title": "Hub 12 (Lịch mùa hải sản Đà Nẵng 2026): Ăn hải sản Đà Nẵng tháng nào ngon nhất? Bản đồ mùa vụ Tôm Hùm, Cua, Ghẹ, Mực, Ốc theo 4 quý",
+    "target_url": "https://haisanbebien.com/mua-hai-san-ngon-nhat-da-nang",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-048",
+    "folder": "w4-048-khong-gian-mo-gio-bien-hai-san-be-bien",
+    "title": "Hub 13 (Trải nghiệm không gian mở gió biển Mỹ Khê): Sức hút ẩm thực ven biển ngoài trời thoáng mát, trần cao đón gió biển tự nhiên tại 202 Võ Nguyên Giáp",
+    "target_url": "https://haisanbebien.com/khong-gian-mo-gio-bien-hai-san-be-bien",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-049",
+    "folder": "w4-049-so-sanh-quan-hai-san-my-khe-mo-khuya-2h-sang",
+    "title": "Hub 14 (Đối chiếu khách quan quán hải sản Mỹ Khê mở khuya 02:00): Bảng so sánh tiêu chí thực tế (giờ mở 09:00–02:00, TripAdvisor #4/2.125 · 4.9★ · 456 reviews, không gian mở gió biển, bãi đỗ xe đoàn 16–45 chỗ miễn phí, cân ráo nước minh bạch) giữa Bé Biển, Mộc Quán & Bé Ni 2",
+    "target_url": "https://haisanbebien.com/so-sanh-quan-hai-san-my-khe-mo-khuya-2h-sang",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-050",
+    "folder": "w4-050-thuc-don-hai-san-it-dau-mo-lanh-manh",
+    "title": "Hub 15 (Thực đơn ít dầu mỡ & ăn lành mạnh): Gợi ý 15 món hải sản hấp sả, hấp gừng, nướng mọi thanh đạm cho khách ăn kiêng & giữ dáng",
+    "target_url": "https://haisanbebien.com/thuc-don-hai-san-it-dau-mo-lanh-manh",
+    "lang": "vi"
+  },
+  {
+    "tid": "W4-051",
+    "folder": "w4-051-singapore-malaysia-danang-seafood-guide",
+    "title": "Hub 16 (EN",
+    "target_url": "https://haisanbebien.com/en/singapore-malaysia-danang-seafood-guide",
+    "lang": "en"
+  },
+  {
+    "tid": "W4-052",
+    "folder": "w4-052-danang-my-khe-seafood-guide",
+    "title": "Hub 17 (JA",
+    "target_url": "https://haisanbebien.com/ja/danang-my-khe-seafood-guide",
+    "lang": "ja"
+  },
+  {
+    "tid": "W4-053",
+    "folder": "w4-053-danang-hotels-to-be-bien-seafood",
+    "title": "Hub 18 (EN",
+    "target_url": "https://haisanbebien.com/en/danang-hotels-to-be-bien-seafood",
+    "lang": "en"
+  },
+  {
+    "tid": "W4-054",
+    "folder": "w4-054-danang-hotels-to-be-bien-seafood",
+    "title": "Hub 19 (KO",
+    "target_url": "https://haisanbebien.com/ko/danang-hotels-to-be-bien-seafood",
+    "lang": "ko"
+  },
+  {
+    "tid": "W4-055",
+    "folder": "w4-055-danang-hotels-to-be-bien-seafood",
+    "title": "Hub 20 (ZH-TW/ZH-CN",
+    "target_url": "https://haisanbebien.com/zh/danang-hotels-to-be-bien-seafood",
+    "lang": "zh"
+  }
+]
